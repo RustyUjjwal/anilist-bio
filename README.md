@@ -97,7 +97,7 @@ lines near the top. Use **Ctrl+F** to find them. Click **Commit changes** when d
 
 | Line to change | What to put |
 |---|---|
-| `TAGLINE` | One line under your name, e.g. `"anime addict &bull; one more episode"`. Use `&bull;` for a dot. |
+| `TAGLINE` | One line under your name, e.g. `"anime addict &bull; one more episode"`. Use `&bull;` for a dot. Themes can add words in front of it with `tagline_prefix`. |
 | `ABOUT` | Your "about me" paragraph. `**word**` makes bold. |
 | `FUN_FACT` | A fun fact. It is hidden behind a spoiler tag on AniList. Don't end it with `!`. |
 | `QUOTE` and `QUOTE_BY` | A favourite quote and who said it. |
@@ -173,7 +173,7 @@ In `anilist_bio_updater.py`, find `THEMES = {` and copy an existing block. Examp
         "symbol": "\u2605",                       # shown either side of your name
         "banner": "banners/mytheme-banner.png",   # image at the top
         "poster": "posters-web/mytheme.jpg",      # under "About me" (optional)
-        "tagline": None,                          # None = use TAGLINE; or your own text
+        "tagline_prefix": None,                   # extra words shown before TAGLINE, or None
         "preset": "default",
         "colors": ("&titleColor=%23F2C14E&backgroundColor=%230B0F0B&textColor=%23E8EFE8"
                    "&circleColor=%232E9E4F&borderColor=%23D4A62A"),
@@ -220,11 +220,9 @@ Card types used here: `statusCompletionOverview`, `animeStats`, `mangaStats`, `f
 |---|---|---|
 | `banners/` | One banner per theme | 1200 x 600, a few hundred KB to ~1.5 MB |
 | `posters-web/` | One poster per theme (web size) | 700 px wide, ~200 KB |
-| `images/`, `posters/` | Original big artwork (optional) | Not used by the workflow |
 
-**Use small files.** Very large images (several MB) may fail to load on AniList. The big
-originals can stay on your computer. They only make the repo heavy, so you can delete
-`images/` and `posters/` from your fork.
+**Use small files.** Very large images (several MB) may fail to load on AniList. Keep large
+original artwork on your computer, not in the repo.
 
 **Make web-sized files from your own artwork** with the two helper tools in `tools/`. You need
 [Python](https://www.python.org/downloads/) and one install: `pip install pillow numpy`.
@@ -299,7 +297,6 @@ posters-web/                  one web-sized poster per theme
 reference-bios/               sample output of every theme (not used by the workflow)
 tools/banner_maker.py         makes a translucent banner from your artwork
 tools/poster_maker.py         shrinks a poster to a small web-sized file
-images/, posters/             original large artwork (optional, not used)
 ```
 
 ## Credits
@@ -308,3 +305,8 @@ images/, posters/             original large artwork (optional, not used)
   not affiliated with AniList).
 - Data and bio hosting by [AniList](https://anilist.co).
 - Anime artwork belongs to its respective owners.
+
+## License
+
+The code is under the [MIT License](LICENSE). The license does not cover the anime artwork in
+this repo, which belongs to its respective owners.
