@@ -67,7 +67,7 @@ THEMES = {
         "symbol": "\u2618",
         "banner": "banners/black-clover-banner.png",
         "poster": "posters-web/blackclover.jpg",
-        "tagline": None,   # None = use TAGLINE above
+        "tagline_prefix": None,   # None = show only TAGLINE
         "preset": "default",
         "colors": ("&titleColor=%239fb58f&backgroundColor=%230e100f&textColor=%23dfe4dc"
                    "&circleColor=%235d7a5a&borderColor=%233f4d40"),
@@ -76,7 +76,7 @@ THEMES = {
         "symbol": "\u2694",
         "banner": "banners/solo-levelling-banner.png",
         "poster": "posters-web/sololeveling.jpg",
-        "tagline": "arise &bull; isekai addict &bull; action lover &bull; one more episode, I swear",   # None = use TAGLINE above
+        "tagline_prefix": "arise",
         "preset": "default",
         "colors": ("&titleColor=%239aa8d8&backgroundColor=%23070a10&textColor=%23d5d9e8"
                    "&circleColor=%233a4f8f&borderColor=%232f3858"),
@@ -85,7 +85,7 @@ THEMES = {
         "symbol": "\u2694",
         "banner": "banners/anilist-profile-banner-enlarged.png",
         "poster": "posters-web/grimjow.jpg",
-        "tagline": None,   # None = use TAGLINE above
+        "tagline_prefix": None,   # None = show only TAGLINE
         "preset": "default",
         "colors": ("&titleColor=%23e9b58f&backgroundColor=%23140a0a&textColor=%23efe0d4"
                    "&circleColor=%23a8332b&borderColor=%23552020"),
@@ -94,7 +94,7 @@ THEMES = {
         "symbol": "\u2620",
         "banner": "banners/bleach-banner.png",
         "poster": ["posters-web/bleach.jpg", "posters-web/bleach2.jpg"],
-        "tagline": "bankai &bull; isekai addict &bull; action lover &bull; one more episode, I swear",   # None = use TAGLINE above
+        "tagline_prefix": "bankai",
         "preset": "default",
         "colors": ("&titleColor=%23e6e6e8&backgroundColor=%230c0c0e&textColor=%23d9d9dc"
                    "&circleColor=%23b83a3a&borderColor=%232c3563"),
@@ -103,7 +103,7 @@ THEMES = {
         "symbol": "\u2720",
         "banner": "banners/attackontitan-banner.png",
         "poster": "posters-web/attackontitan.jpg",
-        "tagline": "dedicate your heart &bull; isekai addict &bull; action lover &bull; one more episode, I swear",   # None = use TAGLINE above
+        "tagline_prefix": "dedicate your heart",
         "preset": "default",
         "colors": ("&titleColor=%23e0c070&backgroundColor=%230a0908&textColor=%23e8e0cf"
                    "&circleColor=%23a63d2f&borderColor=%233b2a1d"),
@@ -112,7 +112,7 @@ THEMES = {
         "symbol": "\u2727",
         "banner": "banners/haikyuu-banner.png",
         "poster": "posters-web/haikyuu.jpg",
-        "tagline": "fly &bull; isekai addict &bull; action lover &bull; one more episode, I swear",   # None = use TAGLINE above
+        "tagline_prefix": "fly",
         "preset": "default",
         "colors": ("&titleColor=%23dc8a45&backgroundColor=%230f0e11&textColor=%23ececec"
                    "&circleColor=%23d27a35&borderColor=%2339291b"),
@@ -121,7 +121,7 @@ THEMES = {
         "symbol": "\u2756",
         "banner": "banners/mobpsycho-banner.png",
         "poster": "posters-web/mobpsycho.jpg",
-        "tagline": "one hundred percent &bull; isekai addict &bull; action lover &bull; one more episode, I swear",   # None = use TAGLINE above
+        "tagline_prefix": "one hundred percent",
         "preset": "default",
         "colors": ("&titleColor=%23e0745c&backgroundColor=%230b0a0b&textColor=%23ece6e2"
                    "&circleColor=%23c9503c&borderColor=%233a1f1c"),
@@ -130,7 +130,7 @@ THEMES = {
         "symbol": "\u272a",
         "banner": "banners/naruto-banner.png",
         "poster": "posters-web/naruto.jpg",
-        "tagline": "believe it &bull; isekai addict &bull; action lover &bull; one more episode, I swear",   # None = use TAGLINE above
+        "tagline_prefix": "believe it",
         "preset": "default",
         "colors": ("&titleColor=%23e8913e&backgroundColor=%230b0b0e&textColor=%23eef0f5"
                    "&circleColor=%23d17a30&borderColor=%233a2a1c"),
@@ -139,7 +139,7 @@ THEMES = {
         "symbol": "\u273f",
         "banner": "banners/demonslayer-banner.png",
         "poster": "posters-web/demonslayer.jpg",
-        "tagline": "total concentration &bull; isekai addict &bull; action lover &bull; one more episode, I swear",   # None = use TAGLINE above
+        "tagline_prefix": "total concentration",
         "preset": "default",
         "colors": ("&titleColor=%236fb59a&backgroundColor=%230a0b0b&textColor=%23e8efe9"
                    "&circleColor=%23c9772f&borderColor=%232f3a33"),
@@ -148,7 +148,7 @@ THEMES = {
         "symbol": "\u25c6",
         "banner": "banners/slime-banner.png",
         "poster": "posters-web/slime.jpg",
-        "tagline": "rimuru would approve &bull; isekai addict &bull; action lover &bull; one more episode, I swear",   # None = use TAGLINE above
+        "tagline_prefix": "rimuru would approve",
         "preset": "default",
         "colors": ("&titleColor=%236fc5e8&backgroundColor=%2308141c&textColor=%23e4f2f8"
                    "&circleColor=%233a9bc4&borderColor=%231d4558"),
@@ -157,7 +157,7 @@ THEMES = {
         "symbol": "\u2726",
         "banner": "banners/jujutsukaisen-banner.png",
         "poster": "posters-web/jujutsukaisen.jpg",
-        "tagline": "domain expansion &bull; isekai addict &bull; action lover &bull; one more episode, I swear",   # None = use TAGLINE above
+        "tagline_prefix": "domain expansion",
         "preset": "default",
         "colors": ("&titleColor=%238aa0ff&backgroundColor=%230a0912&textColor=%23e6e9fb"
                    "&circleColor=%235a6fd6&borderColor=%232a2e55"),
@@ -166,7 +166,7 @@ THEMES = {
         "symbol": "\u2693",
         "banner": "banners/onepiece-banner.png",
         "poster": "posters-web/onepiece.jpg",
-        "tagline": "set sail &bull; isekai addict &bull; action lover &bull; one more episode, I swear",   # None = use TAGLINE above
+        "tagline_prefix": "set sail",
         "preset": "default",
         "colors": ("&titleColor=%23e4d6b0&backgroundColor=%230a0907&textColor=%23e9e4d6"
                    "&circleColor=%23b58f3f&borderColor=%233a3220"),
@@ -385,9 +385,10 @@ def text_sections():
 def build():
     L = []
     banner = _asset(_T.get("banner") or BANNER)
+    tagline = " &bull; ".join(x for x in (_T.get("tagline_prefix"), TAGLINE) if x)
     if banner and "YOUR-" not in banner:
         L += [f"img800({banner})", ""]
-    L += ["~~~", f"# {_T['symbol']} {USER} {_T['symbol']}", f"*{_T['tagline'] or TAGLINE}*", "~~~", "", "---", "",
+    L += ["~~~", f"# {_T['symbol']} {USER} {_T['symbol']}", f"*{tagline}*", "~~~", "", "---", "",
           "## About me", ABOUT, ""]
     posters = _T.get("poster") or []
     if posters:
